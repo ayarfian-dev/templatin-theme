@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2' expr:dir='data:blog.languageDirection' xmlns='http://www.w3.org/1999/xhtml' xmlns:b='http://www.google.com/2005/gml/b' xmlns:data='http://www.google.com/2005/gml/data' xmlns:expr='http://www.google.com/2005/gml/expr'>
+<head>
+<meta content='width=device-width, initial-scale=1, viewport-fit=cover' name='viewport'/>
+<title><data:blog.pageTitle/></title>
+<b:if cond='data:blog.metaDescription != ""'><meta expr:content='data:blog.metaDescription' name='description'/><b:else/><meta content='Templatin adalah marketplace jual beli template blog WordPress, Blogger, dan Ghost. Tema aesthetic, responsif, karya desainer Indonesia.' name='description'/></b:if>
+<meta content='index, follow' name='robots'/>
+<meta content='template blog, tema blog, template wordpress, template blogger, jual template blog, beli template blog' name='keywords'/>
+<meta content='id_ID' property='og:locale'/>
+<meta expr:content='data:blog.pageTitle' property='og:title'/>
+<link href='https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap' rel='stylesheet'/>
+<b:include data='blog' name='all-head-content'/>
+<script type='application/ld+json'>{"@context":"https://schema.org","@graph":[{"@type":"WebSite","name":"Templatin","inLanguage":"id-ID","description":"Marketplace jual beli template blog WordPress dan Blogger"},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Apa itu Templatin?","acceptedAnswer":{"@type":"Answer","text":"Templatin adalah marketplace tempat desainer menjual dan blogger membeli template blog untuk WordPress, Blogger, dan Ghost."}},{"@type":"Question","name":"Berapa harga template blog di Templatin?","acceptedAnswer":{"@type":"Answer","text":"Harga template mulai dari Rp59.000 dan ditentukan langsung oleh penjual."}},{"@type":"Question","name":"Berapa komisi untuk penjual template?","acceptedAnswer":{"@type":"Answer","text":"Penjual mendapat 80% dari setiap penjualan. Pencairan dilakukan setiap tanggal 1."}}]}]}</script>
+<b:skin><![CDATA[
+:root{--bg:#FBF8FF;--card:#FFFFFF;--ink:#1E1B2E;--muted:#625D78;--line:#E4DDF5;--lilac:#C9B8FF;--butter:#FFE98A;--mint:#B5F0D0;--pink:#FFB8D9;--btn:#1E1B2E;--btnt:#FFFFFF;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#14111F;--card:#1E1A2E;--ink:#F3EFFF;--muted:#A9A3C2;--line:#332C4A;--btn:#F3EFFF;--btnt:#14111F}}
+:root[data-theme="dark"]{--bg:#14111F;--card:#1E1A2E;--ink:#F3EFFF;--muted:#A9A3C2;--line:#332C4A;--btn:#F3EFFF;--btnt:#14111F}
+html{scroll-padding-top:env(safe-area-inset-top,0px);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 "DM Sans",system-ui,sans-serif}
+h1,h2,h3{font-family:"Syne",system-ui,sans-serif;margin:0;line-height:1.05;letter-spacing:-.02em}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 20px}
+header{display:flex;align-items:center;justify-content:space-between;padding:18px 0}
+.logo{font:800 26px "Syne",sans-serif;text-decoration:none}
+.logo span{background:var(--lilac);color:#1E1B2E;padding:0 8px;border-radius:10px;margin-left:2px}
+nav{display:flex;gap:6px;align-items:center}
+nav a{text-decoration:none;padding:7px 13px;border-radius:99px;font-weight:500;color:var(--muted)}
+nav a:hover{background:var(--line);color:var(--ink)}
+.cartbtn{border:0;background:var(--btn);color:var(--btnt);padding:9px 16px;border-radius:99px;font:700 14px "DM Sans";cursor:pointer}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(120px,auto);gap:14px;padding:12px 0 40px}
+.b{border-radius:28px;padding:26px;position:relative;overflow:hidden;color:#1E1B2E}
+.b1{grid-column:span 4;grid-row:span 2;background:var(--lilac);display:flex;flex-direction:column;justify-content:space-between}
+.b1 h1{font-size:clamp(34px,6vw,64px);font-weight:800}
+.b1 p{max-width:42ch;margin:14px 0 20px;font-size:17px}
+.btn{display:inline-block;background:#1E1B2E;color:#fff;padding:13px 22px;border-radius:99px;font-weight:700;text-decoration:none;border:0;cursor:pointer;font-family:inherit;font-size:15px;transition:transform .2s}
+.btn:hover{transform:translateY(-2px) rotate(-1deg)}
+.btn.alt{background:rgba(255,255,255,.65);color:#1E1B2E;margin-left:6px}
+.b2{grid-column:span 2;background:var(--butter);display:flex;flex-direction:column;justify-content:space-between}
+.b2 big{font:800 44px "Syne"}
+.b3{grid-column:span 2;background:var(--mint)}
+.b3 h2{font-size:22px;margin-bottom:10px}
+.pal{display:flex;gap:8px;margin-top:6px;flex-wrap:wrap}
+.pal button{width:34px;height:34px;border-radius:50%;border:2.5px solid #1E1B2E;cursor:pointer;padding:0}
+.pal button[aria-pressed="true"]{box-shadow:0 0 0 3px #fff,0 0 0 5px #1E1B2E}
+.b4{grid-column:span 3;background:var(--pink);display:flex;align-items:center;gap:16px}
+.b5{grid-column:span 3;background:var(--card);border:1.5px solid var(--line);color:var(--ink)}
+.sticker{position:absolute;right:16px;top:16px;background:var(--butter);padding:8px 14px;border-radius:99px;font:700 13px "DM Sans";transform:rotate(6deg);border:2px solid #1E1B2E}
+.tv{width:92px;flex:none;aspect-ratio:3/4;border-radius:14px;background:var(--tv,#fff);border:2px solid #1E1B2E;padding:8px;display:flex;flex-direction:column;gap:5px;transition:background .3s}
+.tv i{display:block;height:6px;border-radius:3px;background:#1E1B2E;opacity:.7}
+.tv i:first-child{height:34px;opacity:1;background:var(--tc,#C9B8FF);border-radius:7px}
+.marq{overflow:hidden;border-block:1.5px solid var(--ink);padding:12px 0;background:var(--ink);color:var(--bg)}
+.marq div{display:flex;gap:36px;width:max-content;animation:m 28s linear infinite;font:700 18px "Syne"}
+@keyframes m{to{transform:translateX(-50%)}}
+section{padding:56px 0}
+section h2{font-size:clamp(28px,4.5vw,44px);margin-bottom:8px}
+.sub{color:var(--muted);margin:0 0 26px;max-width:56ch}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:24px}
+.filters button{border:1.5px solid var(--line);background:var(--card);color:var(--ink);padding:8px 16px;border-radius:99px;font:500 14px "DM Sans";cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.card{background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:10px;display:flex;flex-direction:column;transition:transform .2s}
+.card:hover{transform:translateY(-4px)}
+.thumb{height:150px;border-radius:16px;padding:14px;display:flex;flex-direction:column;gap:7px;justify-content:flex-end;color:#1E1B2E}
+.thumb i{display:block;height:7px;border-radius:4px;background:rgba(30,27,46,.35);width:80%}
+.thumb i:first-child{width:50%;height:12px;background:#1E1B2E}
+.info{padding:12px 8px 8px;display:flex;flex-direction:column;gap:4px;flex:1}
+.info h3{font-size:19px}
+.info small{color:var(--muted)}
+.buy{display:flex;justify-content:space-between;align-items:center;padding-top:12px;margin-top:auto}
+.buy strong{font:800 18px "Syne"}
+.buy button{background:var(--btn);color:var(--btnt);border:0;border-radius:99px;padding:9px 15px;font:700 13px "DM Sans";cursor:pointer}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.steps div{border-radius:24px;padding:24px}
+.steps div:nth-child(1){background:var(--mint)}.steps div:nth-child(2){background:var(--butter)}.steps div:nth-child(3){background:var(--pink)}
+.steps h3{font-size:21px;margin-bottom:6px;color:#1E1B2E}.steps p{margin:0;color:#1E1B2E}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.post{background:var(--card);border:1.5px solid var(--line);border-radius:24px;padding:22px}
+.post small{background:var(--lilac);color:#1E1B2E;padding:3px 10px;border-radius:99px;font-weight:700;font-size:12px}
+.post h3{font-size:20px;margin:12px 0 6px}.post p{margin:0;color:var(--muted);font-size:15px}
+details{background:var(--card);border:1.5px solid var(--line);border-radius:18px;padding:16px 20px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{padding:30px 0 44px;color:var(--muted);font-size:14px}
+#toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translate(-50%,30px);background:var(--ink);color:var(--bg);padding:11px 20px;border-radius:99px;opacity:0;transition:.25s;pointer-events:none;font-size:14px;font-weight:500}
+#toast.on{opacity:1;transform:translate(-50%,0)}
+@media (max-width:760px){nav a{display:none}.bento{grid-template-columns:1fr 1fr}.b1{grid-column:span 2;grid-row:auto}.b2,.b3{grid-column:span 1}.b3{grid-column:span 2}.b4,.b5{grid-column:span 2}.steps,.posts{grid-template-columns:1fr}.b2 big{font-size:34px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+
+#navbar-iframe,.Navbar{display:none!important}.entry{line-height:1.8}.entry img{max-width:100%;height:auto;border-radius:16px}.post a{text-decoration:none}
+]]></b:skin>
+</head>
+<body>
+<div class='wrap'>
+<header>
+  <a aria-label='Templatin beranda' class='logo' expr:href='data:blog.homepageUrl'>Templat<span>in</span></a>
+  <nav aria-label='Menu utama'><a expr:href='data:blog.homepageUrl + "#katalog"'>Katalog</a><a expr:href='data:blog.homepageUrl + "#jual"'>Jual</a><a expr:href='data:blog.homepageUrl + "#artikel"'>Artikel</a><a expr:href='data:blog.homepageUrl + "#faq"'>FAQ</a>
+  <button class='cartbtn' id='cartbtn'>Keranjang <span id='cnt'>0</span></button></nav>
+</header>
+</div>
+<main>
+<b:if cond='data:view.isHomepage'>
+<div class='wrap'>
+<div class='bento'>
+  <div class='b b1'>
+    <span class='sticker'>Baru: 40+ tema</span>
+    <div>
+      <h1>Jual beli template blog yang aesthetic.</h1>
+      <p>Template blog WordPress, Blogger, dan Ghost karya desainer Indonesia. Cepat dimuat, rapi di HP, siap pakai.</p>
+    </div>
+    <div><a class='btn' href='#katalog'>Cari template</a><a class='btn alt' href='#jual'>Jual templatemu</a></div>
+  </div>
+  <div class='b b2'><span>Template mulai dari</span><big>Rp59rb</big><span>sekali bayar, pakai selamanya</span></div>
+  <div class='b b3'>
+    <h2>Coba warna tema</h2>
+    <div class='pal' role='group' aria-label='Pilih warna pratinjau'>
+      <button aria-pressed='true' style='background:#C9B8FF' data-c='#C9B8FF' data-b='#FFFFFF' aria-label='Lilac'></button>
+      <button aria-pressed='false' style='background:#FF8FB8' data-c='#FF8FB8' data-b='#FFF1F6' aria-label='Pink'></button>
+      <button aria-pressed='false' style='background:#4ADE9A' data-c='#4ADE9A' data-b='#EFFFF7' aria-label='Hijau mint'></button>
+      <button aria-pressed='false' style='background:#FFD84A' data-c='#FFD84A' data-b='#1E1B2E' aria-label='Kuning di atas gelap'></button>
+    </div>
+  </div>
+  <div class='b b4'><div class='tv' id='tv'><i></i><i></i><i style='width:60%'></i><i></i></div><div><h2 style='font-size:22px'>Pratinjau langsung</h2><p style='margin:6px 0 0'>Setiap template bisa disesuaikan warnanya.</p></div></div>
+  <div class='b b5'><h2 style='font-size:22px'>Semua sudah termasuk</h2><p style='margin:8px 0 0;color:var(--muted)'>Desain responsif, skor kecepatan tinggi, dan panduan pemasangan langkah demi langkah.</p></div>
+</div>
+</div>
+<div class='marq' aria-hidden='true'><div>
+<span>template blog wordpress</span><span>✦</span><span>tema blogger aesthetic</span><span>✦</span><span>jual template blog</span><span>✦</span><span>tema blog minimalis</span><span>✦</span>
+<span>template blog wordpress</span><span>✦</span><span>tema blogger aesthetic</span><span>✦</span><span>jual template blog</span><span>✦</span><span>tema blog minimalis</span><span>✦</span></div></div>
+<div class='wrap'>
+<section id='katalog' aria-labelledby='h-kat'>
+  <h2 id='h-kat'>Katalog template blog terbaru</h2>
+  <p class='sub'>Pilih tema blog sesuai niche kamu, dari personal sampai bisnis.</p>
+  <div class='filters' id='filters' role='group' aria-label='Filter kategori'>
+    <button aria-pressed='true' data-c='all'>Semua</button><button aria-pressed='false' data-c='Personal'>Personal</button><button aria-pressed='false' data-c='Kuliner'>Kuliner</button><button aria-pressed='false' data-c='Travel'>Travel</button><button aria-pressed='false' data-c='Bisnis'>Bisnis</button>
+  </div>
+  <div class='grid' id='grid'></div>
+</section>
+<section id='jual' aria-labelledby='h-jual'>
+  <h2 id='h-jual'>Jual template blog dan dapat 80%</h2>
+  <p class='sub'>Punya desain tema blog? Jual di Templatin dalam tiga langkah.</p>
+  <div class='steps'>
+    <div><h3>Unggah desain</h3><p>Kirim file template dan tangkapan layar. Peninjauan 3 hari kerja.</p></div>
+    <div><h3>Tentukan harga</h3><p>Kamu yang atur harga. Templatin hanya mengambil 20%.</p></div>
+    <div><h3>Cairkan hasilnya</h3><p>Pencairan tiap tanggal 1 ke rekening bank atau e-wallet.</p></div>
+  </div>
+</section>
+</div>
+</b:if>
+<div class='wrap'>
+<section aria-labelledby='h-art' id='artikel'>
+<b:if cond='data:view.isHomepage'><h2 id='h-art'>Tips seputar tema blog</h2><p class='sub'>Panduan memilih, memasang, dan menjual template blog.</p><b:else/><h2 id='h-art'><data:blog.pageName/></h2></b:if>
+<b:section class='main' id='main' showaddelement='no'>
+<b:widget id='Blog1' locked='true' title='Postingan Blog' type='Blog' version='2'>
+<b:includable id='main'>
+<b:if cond='data:view.isSingleItem'>
+<b:loop values='data:posts' var='post'><article class='entry'><data:post.body/></article></b:loop>
+<b:else/>
+<div class='posts'><b:loop values='data:posts' var='post'><article class='post'><small><b:if cond='data:post.labels'><b:loop values='data:post.labels' var='l' index='i'><b:if cond='data:i == 0'><data:l.name/></b:if></b:loop><b:else/>Artikel</b:if></small><h3><a expr:href='data:post.url'><data:post.title/></a></h3><p><data:post.snippet/></p></article></b:loop></div>
+<b:if cond='data:blog.olderPageUrl'><p><a class='btn' expr:href='data:blog.olderPageUrl'>Artikel lama</a></p></b:if>
+</b:if>
+</b:includable>
+</b:widget>
+</b:section>
+</section>
+</div>
+<b:if cond='data:view.isHomepage'>
+<div class='wrap'><section id='faq' aria-labelledby='h-faq'>
+  <h2 id='h-faq'>Pertanyaan yang sering ditanyakan</h2>
+  <p class='sub'></p>
+  <details><summary>Apa itu Templatin?</summary><p>Templatin adalah marketplace tempat desainer menjual dan blogger membeli template blog untuk WordPress, Blogger, dan Ghost.</p></details>
+  <details><summary>Berapa harga template blog di Templatin?</summary><p>Harga mulai dari Rp59.000 dan ditentukan langsung oleh penjual.</p></details>
+  <details><summary>Berapa komisi untuk penjual?</summary><p>Penjual mendapat 80% dari setiap penjualan. Pencairan dilakukan setiap tanggal 1.</p></details>
+</section></div>
+</b:if>
+</main>
+<footer><div class='wrap'>&#169; 2026 Templatin. Marketplace jual beli template blog Indonesia.</div></footer>
+<div id='toast' role='status'></div>
+<script>
+//<![CDATA[
+(function(){
+var tv=document.getElementById("tv");
+document.querySelectorAll(".pal button").forEach(function(b){
+ b.addEventListener("click",function(){
+  tv.style.setProperty("--tc",b.dataset.c);tv.style.setProperty("--tv",b.dataset.b);
+  document.querySelectorAll(".pal button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+ });
+});
+var items=[
+ ["Catatan Senja","Personal",59000,"#C9B8FF"],
+ ["Dapur Rasa","Kuliner",89000,"#FFB8D9"],
+ ["Jalan Jalan","Travel",79000,"#B5F0D0"],
+ ["Kantor Mungil","Bisnis",119000,"#FFE98A"],
+ ["Diary Pastel","Personal",65000,"#FFB8D9"],
+ ["Resep Nusantara","Kuliner",95000,"#FFE98A"],
+ ["Peta Liburan","Travel",99000,"#C9B8FF"],
+ ["Brand Studio","Bisnis",139000,"#B5F0D0"]];
+var grid=document.getElementById("grid"),cnt=0;
+function rp(n){return "Rp"+n.toLocaleString("id-ID")}
+function toast(m){var t=document.getElementById("toast");t.textContent=m;t.classList.add("on");clearTimeout(toast.h);toast.h=setTimeout(function(){t.classList.remove("on")},1800)}
+function draw(c){
+ grid.innerHTML="";
+ items.filter(function(i){return c==="all"||i[1]===c}).forEach(function(i){
+  var d=document.createElement("article");d.className="card";
+  d.innerHTML='<div class="thumb" role="img" aria-label="Pratinjau template blog '+i[0]+'" style="background:'+i[3]+'"><i></i><i></i><i style="width:65%"></i></div><div class="info"><h3>Template blog '+i[0]+'</h3><small>'+i[1]+' · WordPress, Blogger</small><div class="buy"><strong>'+rp(i[2])+'</strong><button>Tambah</button></div></div>';
+  d.querySelector("button").addEventListener("click",function(){cnt++;document.getElementById("cnt").textContent=cnt;toast(i[0]+" masuk keranjang")});
+  grid.appendChild(d);
+ });
+}
+document.querySelectorAll("#filters button").forEach(function(b){
+ b.addEventListener("click",function(){
+  document.querySelectorAll("#filters button").forEach(function(x){x.setAttribute("aria-pressed",x===b)});
+  draw(b.dataset.c);
+ });
+});
+document.getElementById("cartbtn").addEventListener("click",function(){toast(cnt?cnt+" template di keranjang":"Keranjang masih kosong")});
+draw("all");
+})();
+
+//]]>
+</script>
+</body>
+</html>
